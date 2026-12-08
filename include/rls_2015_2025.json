@@ -1,0 +1,2583 @@
+{
+  "status": "OK",
+  "sumber": "BPS",
+  "variabel": "Rata-Rata Lama Sekolah Penduduk Umur 15 Tahun ke Atas Menurut Provinsi",
+  "var_id": 1429,
+  "total_data": 429,
+  "data": [
+    {
+      "provinsi_id": 1100,
+      "provinsi": "ACEH",
+      "tahun": 2015,
+      "rls": 9.32
+    },
+    {
+      "provinsi_id": 1200,
+      "provinsi": "SUMATERA UTARA",
+      "tahun": 2015,
+      "rls": 9.34
+    },
+    {
+      "provinsi_id": 1300,
+      "provinsi": "SUMATERA BARAT",
+      "tahun": 2015,
+      "rls": 8.85
+    },
+    {
+      "provinsi_id": 1400,
+      "provinsi": "RIAU",
+      "tahun": 2015,
+      "rls": 8.89
+    },
+    {
+      "provinsi_id": 1500,
+      "provinsi": "JAMBI",
+      "tahun": 2015,
+      "rls": 8.43
+    },
+    {
+      "provinsi_id": 1600,
+      "provinsi": "SUMATERA SELATAN",
+      "tahun": 2015,
+      "rls": 8.26
+    },
+    {
+      "provinsi_id": 1700,
+      "provinsi": "BENGKULU",
+      "tahun": 2015,
+      "rls": 8.74
+    },
+    {
+      "provinsi_id": 1800,
+      "provinsi": "LAMPUNG",
+      "tahun": 2015,
+      "rls": 8.01
+    },
+    {
+      "provinsi_id": 1900,
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tahun": 2015,
+      "rls": 7.83
+    },
+    {
+      "provinsi_id": 2100,
+      "provinsi": "KEP. RIAU",
+      "tahun": 2015,
+      "rls": 9.85
+    },
+    {
+      "provinsi_id": 3100,
+      "provinsi": "DKI JAKARTA",
+      "tahun": 2015,
+      "rls": 10.9
+    },
+    {
+      "provinsi_id": 3200,
+      "provinsi": "JAWA BARAT",
+      "tahun": 2015,
+      "rls": 8.31
+    },
+    {
+      "provinsi_id": 3300,
+      "provinsi": "JAWA TENGAH",
+      "tahun": 2015,
+      "rls": 7.57
+    },
+    {
+      "provinsi_id": 3400,
+      "provinsi": "DI YOGYAKARTA",
+      "tahun": 2015,
+      "rls": 9.59
+    },
+    {
+      "provinsi_id": 3500,
+      "provinsi": "JAWA TIMUR",
+      "tahun": 2015,
+      "rls": 7.71
+    },
+    {
+      "provinsi_id": 3600,
+      "provinsi": "BANTEN",
+      "tahun": 2015,
+      "rls": 8.7
+    },
+    {
+      "provinsi_id": 5100,
+      "provinsi": "BALI",
+      "tahun": 2015,
+      "rls": 8.8
+    },
+    {
+      "provinsi_id": 5200,
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tahun": 2015,
+      "rls": 7.51
+    },
+    {
+      "provinsi_id": 5300,
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tahun": 2015,
+      "rls": 7.4
+    },
+    {
+      "provinsi_id": 6100,
+      "provinsi": "KALIMANTAN BARAT",
+      "tahun": 2015,
+      "rls": 7.41
+    },
+    {
+      "provinsi_id": 6200,
+      "provinsi": "KALIMANTAN TENGAH",
+      "tahun": 2015,
+      "rls": 8.4
+    },
+    {
+      "provinsi_id": 6300,
+      "provinsi": "KALIMANTAN SELATAN",
+      "tahun": 2015,
+      "rls": 8.14
+    },
+    {
+      "provinsi_id": 6400,
+      "provinsi": "KALIMANTAN TIMUR",
+      "tahun": 2015,
+      "rls": 9.52
+    },
+    {
+      "provinsi_id": 6500,
+      "provinsi": "KALIMANTAN UTARA",
+      "tahun": 2015,
+      "rls": 8.67
+    },
+    {
+      "provinsi_id": 7100,
+      "provinsi": "SULAWESI UTARA",
+      "tahun": 2015,
+      "rls": 9.19
+    },
+    {
+      "provinsi_id": 7200,
+      "provinsi": "SULAWESI TENGAH",
+      "tahun": 2015,
+      "rls": 8.35
+    },
+    {
+      "provinsi_id": 7300,
+      "provinsi": "SULAWESI SELATAN",
+      "tahun": 2015,
+      "rls": 8.2
+    },
+    {
+      "provinsi_id": 7400,
+      "provinsi": "SULAWESI TENGGARA",
+      "tahun": 2015,
+      "rls": 8.74
+    },
+    {
+      "provinsi_id": 7500,
+      "provinsi": "GORONTALO",
+      "tahun": 2015,
+      "rls": 7.58
+    },
+    {
+      "provinsi_id": 7600,
+      "provinsi": "SULAWESI BARAT",
+      "tahun": 2015,
+      "rls": 7.49
+    },
+    {
+      "provinsi_id": 8100,
+      "provinsi": "MALUKU",
+      "tahun": 2015,
+      "rls": 9.54
+    },
+    {
+      "provinsi_id": 8200,
+      "provinsi": "MALUKU UTARA",
+      "tahun": 2015,
+      "rls": 8.81
+    },
+    {
+      "provinsi_id": 9100,
+      "provinsi": "PAPUA BARAT",
+      "tahun": 2015,
+      "rls": 9.47
+    },
+    {
+      "provinsi_id": 9200,
+      "provinsi": "PAPUA BARAT DAYA",
+      "tahun": 2015,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9400,
+      "provinsi": "PAPUA",
+      "tahun": 2015,
+      "rls": 6.27
+    },
+    {
+      "provinsi_id": 9500,
+      "provinsi": "PAPUA SELATAN",
+      "tahun": 2015,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9600,
+      "provinsi": "PAPUA TENGAH",
+      "tahun": 2015,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9700,
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tahun": 2015,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9999,
+      "provinsi": "INDONESIA",
+      "tahun": 2015,
+      "rls": 8.32
+    },
+    {
+      "provinsi_id": 1100,
+      "provinsi": "ACEH",
+      "tahun": 2016,
+      "rls": 9.36
+    },
+    {
+      "provinsi_id": 1200,
+      "provinsi": "SUMATERA UTARA",
+      "tahun": 2016,
+      "rls": 9.46
+    },
+    {
+      "provinsi_id": 1300,
+      "provinsi": "SUMATERA BARAT",
+      "tahun": 2016,
+      "rls": 8.97
+    },
+    {
+      "provinsi_id": 1400,
+      "provinsi": "RIAU",
+      "tahun": 2016,
+      "rls": 8.97
+    },
+    {
+      "provinsi_id": 1500,
+      "provinsi": "JAMBI",
+      "tahun": 2016,
+      "rls": 8.55
+    },
+    {
+      "provinsi_id": 1600,
+      "provinsi": "SUMATERA SELATAN",
+      "tahun": 2016,
+      "rls": 8.32
+    },
+    {
+      "provinsi_id": 1700,
+      "provinsi": "BENGKULU",
+      "tahun": 2016,
+      "rls": 8.82
+    },
+    {
+      "provinsi_id": 1800,
+      "provinsi": "LAMPUNG",
+      "tahun": 2016,
+      "rls": 8.1
+    },
+    {
+      "provinsi_id": 1900,
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tahun": 2016,
+      "rls": 8.04
+    },
+    {
+      "provinsi_id": 2100,
+      "provinsi": "KEP. RIAU",
+      "tahun": 2016,
+      "rls": 9.9
+    },
+    {
+      "provinsi_id": 3100,
+      "provinsi": "DKI JAKARTA",
+      "tahun": 2016,
+      "rls": 10.92
+    },
+    {
+      "provinsi_id": 3200,
+      "provinsi": "JAWA BARAT",
+      "tahun": 2016,
+      "rls": 8.41
+    },
+    {
+      "provinsi_id": 3300,
+      "provinsi": "JAWA TENGAH",
+      "tahun": 2016,
+      "rls": 7.7
+    },
+    {
+      "provinsi_id": 3400,
+      "provinsi": "DI YOGYAKARTA",
+      "tahun": 2016,
+      "rls": 9.62
+    },
+    {
+      "provinsi_id": 3500,
+      "provinsi": "JAWA TIMUR",
+      "tahun": 2016,
+      "rls": 7.78
+    },
+    {
+      "provinsi_id": 3600,
+      "provinsi": "BANTEN",
+      "tahun": 2016,
+      "rls": 8.79
+    },
+    {
+      "provinsi_id": 5100,
+      "provinsi": "BALI",
+      "tahun": 2016,
+      "rls": 8.84
+    },
+    {
+      "provinsi_id": 5200,
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tahun": 2016,
+      "rls": 7.57
+    },
+    {
+      "provinsi_id": 5300,
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tahun": 2016,
+      "rls": 7.54
+    },
+    {
+      "provinsi_id": 6100,
+      "provinsi": "KALIMANTAN BARAT",
+      "tahun": 2016,
+      "rls": 7.49
+    },
+    {
+      "provinsi_id": 6200,
+      "provinsi": "KALIMANTAN TENGAH",
+      "tahun": 2016,
+      "rls": 8.52
+    },
+    {
+      "provinsi_id": 6300,
+      "provinsi": "KALIMANTAN SELATAN",
+      "tahun": 2016,
+      "rls": 8.28
+    },
+    {
+      "provinsi_id": 6400,
+      "provinsi": "KALIMANTAN TIMUR",
+      "tahun": 2016,
+      "rls": 9.55
+    },
+    {
+      "provinsi_id": 6500,
+      "provinsi": "KALIMANTAN UTARA",
+      "tahun": 2016,
+      "rls": 9.01
+    },
+    {
+      "provinsi_id": 7100,
+      "provinsi": "SULAWESI UTARA",
+      "tahun": 2016,
+      "rls": 9.31
+    },
+    {
+      "provinsi_id": 7200,
+      "provinsi": "SULAWESI TENGAH",
+      "tahun": 2016,
+      "rls": 8.56
+    },
+    {
+      "provinsi_id": 7300,
+      "provinsi": "SULAWESI SELATAN",
+      "tahun": 2016,
+      "rls": 8.31
+    },
+    {
+      "provinsi_id": 7400,
+      "provinsi": "SULAWESI TENGGARA",
+      "tahun": 2016,
+      "rls": 8.86
+    },
+    {
+      "provinsi_id": 7500,
+      "provinsi": "GORONTALO",
+      "tahun": 2016,
+      "rls": 7.71
+    },
+    {
+      "provinsi_id": 7600,
+      "provinsi": "SULAWESI BARAT",
+      "tahun": 2016,
+      "rls": 7.76
+    },
+    {
+      "provinsi_id": 8100,
+      "provinsi": "MALUKU",
+      "tahun": 2016,
+      "rls": 9.69
+    },
+    {
+      "provinsi_id": 8200,
+      "provinsi": "MALUKU UTARA",
+      "tahun": 2016,
+      "rls": 8.96
+    },
+    {
+      "provinsi_id": 9100,
+      "provinsi": "PAPUA BARAT",
+      "tahun": 2016,
+      "rls": 9.57
+    },
+    {
+      "provinsi_id": 9200,
+      "provinsi": "PAPUA BARAT DAYA",
+      "tahun": 2016,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9400,
+      "provinsi": "PAPUA",
+      "tahun": 2016,
+      "rls": 6.48
+    },
+    {
+      "provinsi_id": 9500,
+      "provinsi": "PAPUA SELATAN",
+      "tahun": 2016,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9600,
+      "provinsi": "PAPUA TENGAH",
+      "tahun": 2016,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9700,
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tahun": 2016,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9999,
+      "provinsi": "INDONESIA",
+      "tahun": 2016,
+      "rls": 8.42
+    },
+    {
+      "provinsi_id": 1100,
+      "provinsi": "ACEH",
+      "tahun": 2017,
+      "rls": 9.42
+    },
+    {
+      "provinsi_id": 1200,
+      "provinsi": "SUMATERA UTARA",
+      "tahun": 2017,
+      "rls": 9.55
+    },
+    {
+      "provinsi_id": 1300,
+      "provinsi": "SUMATERA BARAT",
+      "tahun": 2017,
+      "rls": 9.02
+    },
+    {
+      "provinsi_id": 1400,
+      "provinsi": "RIAU",
+      "tahun": 2017,
+      "rls": 9.06
+    },
+    {
+      "provinsi_id": 1500,
+      "provinsi": "JAMBI",
+      "tahun": 2017,
+      "rls": 8.61
+    },
+    {
+      "provinsi_id": 1600,
+      "provinsi": "SUMATERA SELATAN",
+      "tahun": 2017,
+      "rls": 8.41
+    },
+    {
+      "provinsi_id": 1700,
+      "provinsi": "BENGKULU",
+      "tahun": 2017,
+      "rls": 8.91
+    },
+    {
+      "provinsi_id": 1800,
+      "provinsi": "LAMPUNG",
+      "tahun": 2017,
+      "rls": 8.19
+    },
+    {
+      "provinsi_id": 1900,
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tahun": 2017,
+      "rls": 8.13
+    },
+    {
+      "provinsi_id": 2100,
+      "provinsi": "KEP. RIAU",
+      "tahun": 2017,
+      "rls": 10.0
+    },
+    {
+      "provinsi_id": 3100,
+      "provinsi": "DKI JAKARTA",
+      "tahun": 2017,
+      "rls": 10.97
+    },
+    {
+      "provinsi_id": 3200,
+      "provinsi": "JAWA BARAT",
+      "tahun": 2017,
+      "rls": 8.46
+    },
+    {
+      "provinsi_id": 3300,
+      "provinsi": "JAWA TENGAH",
+      "tahun": 2017,
+      "rls": 7.77
+    },
+    {
+      "provinsi_id": 3400,
+      "provinsi": "DI YOGYAKARTA",
+      "tahun": 2017,
+      "rls": 9.68
+    },
+    {
+      "provinsi_id": 3500,
+      "provinsi": "JAWA TIMUR",
+      "tahun": 2017,
+      "rls": 7.87
+    },
+    {
+      "provinsi_id": 3600,
+      "provinsi": "BANTEN",
+      "tahun": 2017,
+      "rls": 8.87
+    },
+    {
+      "provinsi_id": 5100,
+      "provinsi": "BALI",
+      "tahun": 2017,
+      "rls": 8.93
+    },
+    {
+      "provinsi_id": 5200,
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tahun": 2017,
+      "rls": 7.64
+    },
+    {
+      "provinsi_id": 5300,
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tahun": 2017,
+      "rls": 7.62
+    },
+    {
+      "provinsi_id": 6100,
+      "provinsi": "KALIMANTAN BARAT",
+      "tahun": 2017,
+      "rls": 7.57
+    },
+    {
+      "provinsi_id": 6200,
+      "provinsi": "KALIMANTAN TENGAH",
+      "tahun": 2017,
+      "rls": 8.59
+    },
+    {
+      "provinsi_id": 6300,
+      "provinsi": "KALIMANTAN SELATAN",
+      "tahun": 2017,
+      "rls": 8.37
+    },
+    {
+      "provinsi_id": 6400,
+      "provinsi": "KALIMANTAN TIMUR",
+      "tahun": 2017,
+      "rls": 9.62
+    },
+    {
+      "provinsi_id": 6500,
+      "provinsi": "KALIMANTAN UTARA",
+      "tahun": 2017,
+      "rls": 9.1
+    },
+    {
+      "provinsi_id": 7100,
+      "provinsi": "SULAWESI UTARA",
+      "tahun": 2017,
+      "rls": 9.4
+    },
+    {
+      "provinsi_id": 7200,
+      "provinsi": "SULAWESI TENGAH",
+      "tahun": 2017,
+      "rls": 8.64
+    },
+    {
+      "provinsi_id": 7300,
+      "provinsi": "SULAWESI SELATAN",
+      "tahun": 2017,
+      "rls": 8.42
+    },
+    {
+      "provinsi_id": 7400,
+      "provinsi": "SULAWESI TENGGARA",
+      "tahun": 2017,
+      "rls": 8.93
+    },
+    {
+      "provinsi_id": 7500,
+      "provinsi": "GORONTALO",
+      "tahun": 2017,
+      "rls": 7.77
+    },
+    {
+      "provinsi_id": 7600,
+      "provinsi": "SULAWESI BARAT",
+      "tahun": 2017,
+      "rls": 7.84
+    },
+    {
+      "provinsi_id": 8100,
+      "provinsi": "MALUKU",
+      "tahun": 2017,
+      "rls": 9.74
+    },
+    {
+      "provinsi_id": 8200,
+      "provinsi": "MALUKU UTARA",
+      "tahun": 2017,
+      "rls": 9.0
+    },
+    {
+      "provinsi_id": 9100,
+      "provinsi": "PAPUA BARAT",
+      "tahun": 2017,
+      "rls": 9.67
+    },
+    {
+      "provinsi_id": 9200,
+      "provinsi": "PAPUA BARAT DAYA",
+      "tahun": 2017,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9400,
+      "provinsi": "PAPUA",
+      "tahun": 2017,
+      "rls": 6.58
+    },
+    {
+      "provinsi_id": 9500,
+      "provinsi": "PAPUA SELATAN",
+      "tahun": 2017,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9600,
+      "provinsi": "PAPUA TENGAH",
+      "tahun": 2017,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9700,
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tahun": 2017,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9999,
+      "provinsi": "INDONESIA",
+      "tahun": 2017,
+      "rls": 8.5
+    },
+    {
+      "provinsi_id": 1100,
+      "provinsi": "ACEH",
+      "tahun": 2018,
+      "rls": 9.46
+    },
+    {
+      "provinsi_id": 1200,
+      "provinsi": "SUMATERA UTARA",
+      "tahun": 2018,
+      "rls": 9.61
+    },
+    {
+      "provinsi_id": 1300,
+      "provinsi": "SUMATERA BARAT",
+      "tahun": 2018,
+      "rls": 9.1
+    },
+    {
+      "provinsi_id": 1400,
+      "provinsi": "RIAU",
+      "tahun": 2018,
+      "rls": 9.11
+    },
+    {
+      "provinsi_id": 1500,
+      "provinsi": "JAMBI",
+      "tahun": 2018,
+      "rls": 8.7
+    },
+    {
+      "provinsi_id": 1600,
+      "provinsi": "SUMATERA SELATAN",
+      "tahun": 2018,
+      "rls": 8.48
+    },
+    {
+      "provinsi_id": 1700,
+      "provinsi": "BENGKULU",
+      "tahun": 2018,
+      "rls": 8.94
+    },
+    {
+      "provinsi_id": 1800,
+      "provinsi": "LAMPUNG",
+      "tahun": 2018,
+      "rls": 8.29
+    },
+    {
+      "provinsi_id": 1900,
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tahun": 2018,
+      "rls": 8.24
+    },
+    {
+      "provinsi_id": 2100,
+      "provinsi": "KEP. RIAU",
+      "tahun": 2018,
+      "rls": 10.01
+    },
+    {
+      "provinsi_id": 3100,
+      "provinsi": "DKI JAKARTA",
+      "tahun": 2018,
+      "rls": 11.06
+    },
+    {
+      "provinsi_id": 3200,
+      "provinsi": "JAWA BARAT",
+      "tahun": 2018,
+      "rls": 8.61
+    },
+    {
+      "provinsi_id": 3300,
+      "provinsi": "JAWA TENGAH",
+      "tahun": 2018,
+      "rls": 7.84
+    },
+    {
+      "provinsi_id": 3400,
+      "provinsi": "DI YOGYAKARTA",
+      "tahun": 2018,
+      "rls": 9.73
+    },
+    {
+      "provinsi_id": 3500,
+      "provinsi": "JAWA TIMUR",
+      "tahun": 2018,
+      "rls": 7.93
+    },
+    {
+      "provinsi_id": 3600,
+      "provinsi": "BANTEN",
+      "tahun": 2018,
+      "rls": 8.93
+    },
+    {
+      "provinsi_id": 5100,
+      "provinsi": "BALI",
+      "tahun": 2018,
+      "rls": 9.0
+    },
+    {
+      "provinsi_id": 5200,
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tahun": 2018,
+      "rls": 7.69
+    },
+    {
+      "provinsi_id": 5300,
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tahun": 2018,
+      "rls": 7.7
+    },
+    {
+      "provinsi_id": 6100,
+      "provinsi": "KALIMANTAN BARAT",
+      "tahun": 2018,
+      "rls": 7.65
+    },
+    {
+      "provinsi_id": 6200,
+      "provinsi": "KALIMANTAN TENGAH",
+      "tahun": 2018,
+      "rls": 8.66
+    },
+    {
+      "provinsi_id": 6300,
+      "provinsi": "KALIMANTAN SELATAN",
+      "tahun": 2018,
+      "rls": 8.45
+    },
+    {
+      "provinsi_id": 6400,
+      "provinsi": "KALIMANTAN TIMUR",
+      "tahun": 2018,
+      "rls": 9.63
+    },
+    {
+      "provinsi_id": 6500,
+      "provinsi": "KALIMANTAN UTARA",
+      "tahun": 2018,
+      "rls": 9.18
+    },
+    {
+      "provinsi_id": 7100,
+      "provinsi": "SULAWESI UTARA",
+      "tahun": 2018,
+      "rls": 9.51
+    },
+    {
+      "provinsi_id": 7200,
+      "provinsi": "SULAWESI TENGAH",
+      "tahun": 2018,
+      "rls": 8.74
+    },
+    {
+      "provinsi_id": 7300,
+      "provinsi": "SULAWESI SELATAN",
+      "tahun": 2018,
+      "rls": 8.45
+    },
+    {
+      "provinsi_id": 7400,
+      "provinsi": "SULAWESI TENGGARA",
+      "tahun": 2018,
+      "rls": 9.03
+    },
+    {
+      "provinsi_id": 7500,
+      "provinsi": "GORONTALO",
+      "tahun": 2018,
+      "rls": 7.83
+    },
+    {
+      "provinsi_id": 7600,
+      "provinsi": "SULAWESI BARAT",
+      "tahun": 2018,
+      "rls": 7.94
+    },
+    {
+      "provinsi_id": 8100,
+      "provinsi": "MALUKU",
+      "tahun": 2018,
+      "rls": 9.78
+    },
+    {
+      "provinsi_id": 8200,
+      "provinsi": "MALUKU UTARA",
+      "tahun": 2018,
+      "rls": 9.07
+    },
+    {
+      "provinsi_id": 9100,
+      "provinsi": "PAPUA BARAT",
+      "tahun": 2018,
+      "rls": 9.73
+    },
+    {
+      "provinsi_id": 9200,
+      "provinsi": "PAPUA BARAT DAYA",
+      "tahun": 2018,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9400,
+      "provinsi": "PAPUA",
+      "tahun": 2018,
+      "rls": 6.66
+    },
+    {
+      "provinsi_id": 9500,
+      "provinsi": "PAPUA SELATAN",
+      "tahun": 2018,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9600,
+      "provinsi": "PAPUA TENGAH",
+      "tahun": 2018,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9700,
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tahun": 2018,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9999,
+      "provinsi": "INDONESIA",
+      "tahun": 2018,
+      "rls": 8.58
+    },
+    {
+      "provinsi_id": 1100,
+      "provinsi": "ACEH",
+      "tahun": 2019,
+      "rls": 9.59
+    },
+    {
+      "provinsi_id": 1200,
+      "provinsi": "SUMATERA UTARA",
+      "tahun": 2019,
+      "rls": 9.71
+    },
+    {
+      "provinsi_id": 1300,
+      "provinsi": "SUMATERA BARAT",
+      "tahun": 2019,
+      "rls": 9.22
+    },
+    {
+      "provinsi_id": 1400,
+      "provinsi": "RIAU",
+      "tahun": 2019,
+      "rls": 9.35
+    },
+    {
+      "provinsi_id": 1500,
+      "provinsi": "JAMBI",
+      "tahun": 2019,
+      "rls": 8.86
+    },
+    {
+      "provinsi_id": 1600,
+      "provinsi": "SUMATERA SELATAN",
+      "tahun": 2019,
+      "rls": 8.6
+    },
+    {
+      "provinsi_id": 1700,
+      "provinsi": "BENGKULU",
+      "tahun": 2019,
+      "rls": 9.08
+    },
+    {
+      "provinsi_id": 1800,
+      "provinsi": "LAMPUNG",
+      "tahun": 2019,
+      "rls": 8.36
+    },
+    {
+      "provinsi_id": 1900,
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tahun": 2019,
+      "rls": 8.35
+    },
+    {
+      "provinsi_id": 2100,
+      "provinsi": "KEP. RIAU",
+      "tahun": 2019,
+      "rls": 10.13
+    },
+    {
+      "provinsi_id": 3100,
+      "provinsi": "DKI JAKARTA",
+      "tahun": 2019,
+      "rls": 11.11
+    },
+    {
+      "provinsi_id": 3200,
+      "provinsi": "JAWA BARAT",
+      "tahun": 2019,
+      "rls": 8.79
+    },
+    {
+      "provinsi_id": 3300,
+      "provinsi": "JAWA TENGAH",
+      "tahun": 2019,
+      "rls": 8.03
+    },
+    {
+      "provinsi_id": 3400,
+      "provinsi": "DI YOGYAKARTA",
+      "tahun": 2019,
+      "rls": 9.83
+    },
+    {
+      "provinsi_id": 3500,
+      "provinsi": "JAWA TIMUR",
+      "tahun": 2019,
+      "rls": 8.11
+    },
+    {
+      "provinsi_id": 3600,
+      "provinsi": "BANTEN",
+      "tahun": 2019,
+      "rls": 9.07
+    },
+    {
+      "provinsi_id": 5100,
+      "provinsi": "BALI",
+      "tahun": 2019,
+      "rls": 9.19
+    },
+    {
+      "provinsi_id": 5200,
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tahun": 2019,
+      "rls": 7.98
+    },
+    {
+      "provinsi_id": 5300,
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tahun": 2019,
+      "rls": 7.98
+    },
+    {
+      "provinsi_id": 6100,
+      "provinsi": "KALIMANTAN BARAT",
+      "tahun": 2019,
+      "rls": 7.8
+    },
+    {
+      "provinsi_id": 6200,
+      "provinsi": "KALIMANTAN TENGAH",
+      "tahun": 2019,
+      "rls": 8.83
+    },
+    {
+      "provinsi_id": 6300,
+      "provinsi": "KALIMANTAN SELATAN",
+      "tahun": 2019,
+      "rls": 8.59
+    },
+    {
+      "provinsi_id": 6400,
+      "provinsi": "KALIMANTAN TIMUR",
+      "tahun": 2019,
+      "rls": 9.88
+    },
+    {
+      "provinsi_id": 6500,
+      "provinsi": "KALIMANTAN UTARA",
+      "tahun": 2019,
+      "rls": 9.24
+    },
+    {
+      "provinsi_id": 7100,
+      "provinsi": "SULAWESI UTARA",
+      "tahun": 2019,
+      "rls": 9.63
+    },
+    {
+      "provinsi_id": 7200,
+      "provinsi": "SULAWESI TENGAH",
+      "tahun": 2019,
+      "rls": 8.98
+    },
+    {
+      "provinsi_id": 7300,
+      "provinsi": "SULAWESI SELATAN",
+      "tahun": 2019,
+      "rls": 8.73
+    },
+    {
+      "provinsi_id": 7400,
+      "provinsi": "SULAWESI TENGGARA",
+      "tahun": 2019,
+      "rls": 9.25
+    },
+    {
+      "provinsi_id": 7500,
+      "provinsi": "GORONTALO",
+      "tahun": 2019,
+      "rls": 8.11
+    },
+    {
+      "provinsi_id": 7600,
+      "provinsi": "SULAWESI BARAT",
+      "tahun": 2019,
+      "rls": 8.22
+    },
+    {
+      "provinsi_id": 8100,
+      "provinsi": "MALUKU",
+      "tahun": 2019,
+      "rls": 10.03
+    },
+    {
+      "provinsi_id": 8200,
+      "provinsi": "MALUKU UTARA",
+      "tahun": 2019,
+      "rls": 9.32
+    },
+    {
+      "provinsi_id": 9100,
+      "provinsi": "PAPUA BARAT",
+      "tahun": 2019,
+      "rls": 9.92
+    },
+    {
+      "provinsi_id": 9200,
+      "provinsi": "PAPUA BARAT DAYA",
+      "tahun": 2019,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9400,
+      "provinsi": "PAPUA",
+      "tahun": 2019,
+      "rls": 6.85
+    },
+    {
+      "provinsi_id": 9500,
+      "provinsi": "PAPUA SELATAN",
+      "tahun": 2019,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9600,
+      "provinsi": "PAPUA TENGAH",
+      "tahun": 2019,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9700,
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tahun": 2019,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9999,
+      "provinsi": "INDONESIA",
+      "tahun": 2019,
+      "rls": 8.75
+    },
+    {
+      "provinsi_id": 1100,
+      "provinsi": "ACEH",
+      "tahun": 2020,
+      "rls": 9.71
+    },
+    {
+      "provinsi_id": 1200,
+      "provinsi": "SUMATERA UTARA",
+      "tahun": 2020,
+      "rls": 9.83
+    },
+    {
+      "provinsi_id": 1300,
+      "provinsi": "SUMATERA BARAT",
+      "tahun": 2020,
+      "rls": 9.34
+    },
+    {
+      "provinsi_id": 1400,
+      "provinsi": "RIAU",
+      "tahun": 2020,
+      "rls": 9.47
+    },
+    {
+      "provinsi_id": 1500,
+      "provinsi": "JAMBI",
+      "tahun": 2020,
+      "rls": 8.97
+    },
+    {
+      "provinsi_id": 1600,
+      "provinsi": "SUMATERA SELATAN",
+      "tahun": 2020,
+      "rls": 8.68
+    },
+    {
+      "provinsi_id": 1700,
+      "provinsi": "BENGKULU",
+      "tahun": 2020,
+      "rls": 9.2
+    },
+    {
+      "provinsi_id": 1800,
+      "provinsi": "LAMPUNG",
+      "tahun": 2020,
+      "rls": 8.51
+    },
+    {
+      "provinsi_id": 1900,
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tahun": 2020,
+      "rls": 8.49
+    },
+    {
+      "provinsi_id": 2100,
+      "provinsi": "KEP. RIAU",
+      "tahun": 2020,
+      "rls": 10.22
+    },
+    {
+      "provinsi_id": 3100,
+      "provinsi": "DKI JAKARTA",
+      "tahun": 2020,
+      "rls": 11.17
+    },
+    {
+      "provinsi_id": 3200,
+      "provinsi": "JAWA BARAT",
+      "tahun": 2020,
+      "rls": 8.96
+    },
+    {
+      "provinsi_id": 3300,
+      "provinsi": "JAWA TENGAH",
+      "tahun": 2020,
+      "rls": 8.19
+    },
+    {
+      "provinsi_id": 3400,
+      "provinsi": "DI YOGYAKARTA",
+      "tahun": 2020,
+      "rls": 9.95
+    },
+    {
+      "provinsi_id": 3500,
+      "provinsi": "JAWA TIMUR",
+      "tahun": 2020,
+      "rls": 8.31
+    },
+    {
+      "provinsi_id": 3600,
+      "provinsi": "BANTEN",
+      "tahun": 2020,
+      "rls": 9.22
+    },
+    {
+      "provinsi_id": 5100,
+      "provinsi": "BALI",
+      "tahun": 2020,
+      "rls": 9.31
+    },
+    {
+      "provinsi_id": 5200,
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tahun": 2020,
+      "rls": 8.08
+    },
+    {
+      "provinsi_id": 5300,
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tahun": 2020,
+      "rls": 8.09
+    },
+    {
+      "provinsi_id": 6100,
+      "provinsi": "KALIMANTAN BARAT",
+      "tahun": 2020,
+      "rls": 7.9
+    },
+    {
+      "provinsi_id": 6200,
+      "provinsi": "KALIMANTAN TENGAH",
+      "tahun": 2020,
+      "rls": 8.95
+    },
+    {
+      "provinsi_id": 6300,
+      "provinsi": "KALIMANTAN SELATAN",
+      "tahun": 2020,
+      "rls": 8.69
+    },
+    {
+      "provinsi_id": 6400,
+      "provinsi": "KALIMANTAN TIMUR",
+      "tahun": 2020,
+      "rls": 9.99
+    },
+    {
+      "provinsi_id": 6500,
+      "provinsi": "KALIMANTAN UTARA",
+      "tahun": 2020,
+      "rls": 9.3
+    },
+    {
+      "provinsi_id": 7100,
+      "provinsi": "SULAWESI UTARA",
+      "tahun": 2020,
+      "rls": 9.74
+    },
+    {
+      "provinsi_id": 7200,
+      "provinsi": "SULAWESI TENGAH",
+      "tahun": 2020,
+      "rls": 9.09
+    },
+    {
+      "provinsi_id": 7300,
+      "provinsi": "SULAWESI SELATAN",
+      "tahun": 2020,
+      "rls": 8.86
+    },
+    {
+      "provinsi_id": 7400,
+      "provinsi": "SULAWESI TENGGARA",
+      "tahun": 2020,
+      "rls": 9.41
+    },
+    {
+      "provinsi_id": 7500,
+      "provinsi": "GORONTALO",
+      "tahun": 2020,
+      "rls": 8.26
+    },
+    {
+      "provinsi_id": 7600,
+      "provinsi": "SULAWESI BARAT",
+      "tahun": 2020,
+      "rls": 8.33
+    },
+    {
+      "provinsi_id": 8100,
+      "provinsi": "MALUKU",
+      "tahun": 2020,
+      "rls": 10.2
+    },
+    {
+      "provinsi_id": 8200,
+      "provinsi": "MALUKU UTARA",
+      "tahun": 2020,
+      "rls": 9.42
+    },
+    {
+      "provinsi_id": 9100,
+      "provinsi": "PAPUA BARAT",
+      "tahun": 2020,
+      "rls": 10.0
+    },
+    {
+      "provinsi_id": 9200,
+      "provinsi": "PAPUA BARAT DAYA",
+      "tahun": 2020,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9400,
+      "provinsi": "PAPUA",
+      "tahun": 2020,
+      "rls": 6.96
+    },
+    {
+      "provinsi_id": 9500,
+      "provinsi": "PAPUA SELATAN",
+      "tahun": 2020,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9600,
+      "provinsi": "PAPUA TENGAH",
+      "tahun": 2020,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9700,
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tahun": 2020,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9999,
+      "provinsi": "INDONESIA",
+      "tahun": 2020,
+      "rls": 8.9
+    },
+    {
+      "provinsi_id": 1100,
+      "provinsi": "ACEH",
+      "tahun": 2021,
+      "rls": 9.77
+    },
+    {
+      "provinsi_id": 1200,
+      "provinsi": "SUMATERA UTARA",
+      "tahun": 2021,
+      "rls": 9.88
+    },
+    {
+      "provinsi_id": 1300,
+      "provinsi": "SUMATERA BARAT",
+      "tahun": 2021,
+      "rls": 9.46
+    },
+    {
+      "provinsi_id": 1400,
+      "provinsi": "RIAU",
+      "tahun": 2021,
+      "rls": 9.52
+    },
+    {
+      "provinsi_id": 1500,
+      "provinsi": "JAMBI",
+      "tahun": 2021,
+      "rls": 9.03
+    },
+    {
+      "provinsi_id": 1600,
+      "provinsi": "SUMATERA SELATAN",
+      "tahun": 2021,
+      "rls": 8.78
+    },
+    {
+      "provinsi_id": 1700,
+      "provinsi": "BENGKULU",
+      "tahun": 2021,
+      "rls": 9.26
+    },
+    {
+      "provinsi_id": 1800,
+      "provinsi": "LAMPUNG",
+      "tahun": 2021,
+      "rls": 8.56
+    },
+    {
+      "provinsi_id": 1900,
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tahun": 2021,
+      "rls": 8.54
+    },
+    {
+      "provinsi_id": 2100,
+      "provinsi": "KEP. RIAU",
+      "tahun": 2021,
+      "rls": 10.38
+    },
+    {
+      "provinsi_id": 3100,
+      "provinsi": "DKI JAKARTA",
+      "tahun": 2021,
+      "rls": 11.2
+    },
+    {
+      "provinsi_id": 3200,
+      "provinsi": "JAWA BARAT",
+      "tahun": 2021,
+      "rls": 9.03
+    },
+    {
+      "provinsi_id": 3300,
+      "provinsi": "JAWA TENGAH",
+      "tahun": 2021,
+      "rls": 8.26
+    },
+    {
+      "provinsi_id": 3400,
+      "provinsi": "DI YOGYAKARTA",
+      "tahun": 2021,
+      "rls": 10.04
+    },
+    {
+      "provinsi_id": 3500,
+      "provinsi": "JAWA TIMUR",
+      "tahun": 2021,
+      "rls": 8.37
+    },
+    {
+      "provinsi_id": 3600,
+      "provinsi": "BANTEN",
+      "tahun": 2021,
+      "rls": 9.29
+    },
+    {
+      "provinsi_id": 5100,
+      "provinsi": "BALI",
+      "tahun": 2021,
+      "rls": 9.45
+    },
+    {
+      "provinsi_id": 5200,
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tahun": 2021,
+      "rls": 8.13
+    },
+    {
+      "provinsi_id": 5300,
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tahun": 2021,
+      "rls": 8.2
+    },
+    {
+      "provinsi_id": 6100,
+      "provinsi": "KALIMANTAN BARAT",
+      "tahun": 2021,
+      "rls": 8.0
+    },
+    {
+      "provinsi_id": 6200,
+      "provinsi": "KALIMANTAN TENGAH",
+      "tahun": 2021,
+      "rls": 9.03
+    },
+    {
+      "provinsi_id": 6300,
+      "provinsi": "KALIMANTAN SELATAN",
+      "tahun": 2021,
+      "rls": 8.74
+    },
+    {
+      "provinsi_id": 6400,
+      "provinsi": "KALIMANTAN TIMUR",
+      "tahun": 2021,
+      "rls": 10.09
+    },
+    {
+      "provinsi_id": 6500,
+      "provinsi": "KALIMANTAN UTARA",
+      "tahun": 2021,
+      "rls": 9.4
+    },
+    {
+      "provinsi_id": 7100,
+      "provinsi": "SULAWESI UTARA",
+      "tahun": 2021,
+      "rls": 9.83
+    },
+    {
+      "provinsi_id": 7200,
+      "provinsi": "SULAWESI TENGAH",
+      "tahun": 2021,
+      "rls": 9.18
+    },
+    {
+      "provinsi_id": 7300,
+      "provinsi": "SULAWESI SELATAN",
+      "tahun": 2021,
+      "rls": 8.95
+    },
+    {
+      "provinsi_id": 7400,
+      "provinsi": "SULAWESI TENGGARA",
+      "tahun": 2021,
+      "rls": 9.52
+    },
+    {
+      "provinsi_id": 7500,
+      "provinsi": "GORONTALO",
+      "tahun": 2021,
+      "rls": 8.32
+    },
+    {
+      "provinsi_id": 7600,
+      "provinsi": "SULAWESI BARAT",
+      "tahun": 2021,
+      "rls": 8.39
+    },
+    {
+      "provinsi_id": 8100,
+      "provinsi": "MALUKU",
+      "tahun": 2021,
+      "rls": 10.25
+    },
+    {
+      "provinsi_id": 8200,
+      "provinsi": "MALUKU UTARA",
+      "tahun": 2021,
+      "rls": 9.51
+    },
+    {
+      "provinsi_id": 9100,
+      "provinsi": "PAPUA BARAT",
+      "tahun": 2021,
+      "rls": 10.03
+    },
+    {
+      "provinsi_id": 9200,
+      "provinsi": "PAPUA BARAT DAYA",
+      "tahun": 2021,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9400,
+      "provinsi": "PAPUA",
+      "tahun": 2021,
+      "rls": 7.05
+    },
+    {
+      "provinsi_id": 9500,
+      "provinsi": "PAPUA SELATAN",
+      "tahun": 2021,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9600,
+      "provinsi": "PAPUA TENGAH",
+      "tahun": 2021,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9700,
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tahun": 2021,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9999,
+      "provinsi": "INDONESIA",
+      "tahun": 2021,
+      "rls": 8.97
+    },
+    {
+      "provinsi_id": 1100,
+      "provinsi": "ACEH",
+      "tahun": 2022,
+      "rls": 9.79
+    },
+    {
+      "provinsi_id": 1200,
+      "provinsi": "SUMATERA UTARA",
+      "tahun": 2022,
+      "rls": 9.99
+    },
+    {
+      "provinsi_id": 1300,
+      "provinsi": "SUMATERA BARAT",
+      "tahun": 2022,
+      "rls": 9.51
+    },
+    {
+      "provinsi_id": 1400,
+      "provinsi": "RIAU",
+      "tahun": 2022,
+      "rls": 9.54
+    },
+    {
+      "provinsi_id": 1500,
+      "provinsi": "JAMBI",
+      "tahun": 2022,
+      "rls": 9.07
+    },
+    {
+      "provinsi_id": 1600,
+      "provinsi": "SUMATERA SELATAN",
+      "tahun": 2022,
+      "rls": 8.82
+    },
+    {
+      "provinsi_id": 1700,
+      "provinsi": "BENGKULU",
+      "tahun": 2022,
+      "rls": 9.28
+    },
+    {
+      "provinsi_id": 1800,
+      "provinsi": "LAMPUNG",
+      "tahun": 2022,
+      "rls": 8.61
+    },
+    {
+      "provinsi_id": 1900,
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tahun": 2022,
+      "rls": 8.57
+    },
+    {
+      "provinsi_id": 2100,
+      "provinsi": "KEP. RIAU",
+      "tahun": 2022,
+      "rls": 10.46
+    },
+    {
+      "provinsi_id": 3100,
+      "provinsi": "DKI JAKARTA",
+      "tahun": 2022,
+      "rls": 11.3
+    },
+    {
+      "provinsi_id": 3200,
+      "provinsi": "JAWA BARAT",
+      "tahun": 2022,
+      "rls": 9.14
+    },
+    {
+      "provinsi_id": 3300,
+      "provinsi": "JAWA TENGAH",
+      "tahun": 2022,
+      "rls": 8.38
+    },
+    {
+      "provinsi_id": 3400,
+      "provinsi": "DI YOGYAKARTA",
+      "tahun": 2022,
+      "rls": 10.07
+    },
+    {
+      "provinsi_id": 3500,
+      "provinsi": "JAWA TIMUR",
+      "tahun": 2022,
+      "rls": 8.5
+    },
+    {
+      "provinsi_id": 3600,
+      "provinsi": "BANTEN",
+      "tahun": 2022,
+      "rls": 9.46
+    },
+    {
+      "provinsi_id": 5100,
+      "provinsi": "BALI",
+      "tahun": 2022,
+      "rls": 9.74
+    },
+    {
+      "provinsi_id": 5200,
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tahun": 2022,
+      "rls": 8.31
+    },
+    {
+      "provinsi_id": 5300,
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tahun": 2022,
+      "rls": 8.25
+    },
+    {
+      "provinsi_id": 6100,
+      "provinsi": "KALIMANTAN BARAT",
+      "tahun": 2022,
+      "rls": 8.1
+    },
+    {
+      "provinsi_id": 6200,
+      "provinsi": "KALIMANTAN TENGAH",
+      "tahun": 2022,
+      "rls": 9.03
+    },
+    {
+      "provinsi_id": 6300,
+      "provinsi": "KALIMANTAN SELATAN",
+      "tahun": 2022,
+      "rls": 8.89
+    },
+    {
+      "provinsi_id": 6400,
+      "provinsi": "KALIMANTAN TIMUR",
+      "tahun": 2022,
+      "rls": 10.13
+    },
+    {
+      "provinsi_id": 6500,
+      "provinsi": "KALIMANTAN UTARA",
+      "tahun": 2022,
+      "rls": 9.45
+    },
+    {
+      "provinsi_id": 7100,
+      "provinsi": "SULAWESI UTARA",
+      "tahun": 2022,
+      "rls": 9.87
+    },
+    {
+      "provinsi_id": 7200,
+      "provinsi": "SULAWESI TENGAH",
+      "tahun": 2022,
+      "rls": 9.17
+    },
+    {
+      "provinsi_id": 7300,
+      "provinsi": "SULAWESI SELATAN",
+      "tahun": 2022,
+      "rls": 9.09
+    },
+    {
+      "provinsi_id": 7400,
+      "provinsi": "SULAWESI TENGGARA",
+      "tahun": 2022,
+      "rls": 9.59
+    },
+    {
+      "provinsi_id": 7500,
+      "provinsi": "GORONTALO",
+      "tahun": 2022,
+      "rls": 8.39
+    },
+    {
+      "provinsi_id": 7600,
+      "provinsi": "SULAWESI BARAT",
+      "tahun": 2022,
+      "rls": 8.47
+    },
+    {
+      "provinsi_id": 8100,
+      "provinsi": "MALUKU",
+      "tahun": 2022,
+      "rls": 10.37
+    },
+    {
+      "provinsi_id": 8200,
+      "provinsi": "MALUKU UTARA",
+      "tahun": 2022,
+      "rls": 9.6
+    },
+    {
+      "provinsi_id": 9100,
+      "provinsi": "PAPUA BARAT",
+      "tahun": 2022,
+      "rls": 10.14
+    },
+    {
+      "provinsi_id": 9200,
+      "provinsi": "PAPUA BARAT DAYA",
+      "tahun": 2022,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9400,
+      "provinsi": "PAPUA",
+      "tahun": 2022,
+      "rls": 7.31
+    },
+    {
+      "provinsi_id": 9500,
+      "provinsi": "PAPUA SELATAN",
+      "tahun": 2022,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9600,
+      "provinsi": "PAPUA TENGAH",
+      "tahun": 2022,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9700,
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tahun": 2022,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9999,
+      "provinsi": "INDONESIA",
+      "tahun": 2022,
+      "rls": 9.08
+    },
+    {
+      "provinsi_id": 1100,
+      "provinsi": "ACEH",
+      "tahun": 2023,
+      "rls": 9.89
+    },
+    {
+      "provinsi_id": 1200,
+      "provinsi": "SUMATERA UTARA",
+      "tahun": 2023,
+      "rls": 10.07
+    },
+    {
+      "provinsi_id": 1300,
+      "provinsi": "SUMATERA BARAT",
+      "tahun": 2023,
+      "rls": 9.59
+    },
+    {
+      "provinsi_id": 1400,
+      "provinsi": "RIAU",
+      "tahun": 2023,
+      "rls": 9.6
+    },
+    {
+      "provinsi_id": 1500,
+      "provinsi": "JAMBI",
+      "tahun": 2023,
+      "rls": 9.16
+    },
+    {
+      "provinsi_id": 1600,
+      "provinsi": "SUMATERA SELATAN",
+      "tahun": 2023,
+      "rls": 8.9
+    },
+    {
+      "provinsi_id": 1700,
+      "provinsi": "BENGKULU",
+      "tahun": 2023,
+      "rls": 9.35
+    },
+    {
+      "provinsi_id": 1800,
+      "provinsi": "LAMPUNG",
+      "tahun": 2023,
+      "rls": 8.72
+    },
+    {
+      "provinsi_id": 1900,
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tahun": 2023,
+      "rls": 8.66
+    },
+    {
+      "provinsi_id": 2100,
+      "provinsi": "KEP. RIAU",
+      "tahun": 2023,
+      "rls": 10.52
+    },
+    {
+      "provinsi_id": 3100,
+      "provinsi": "DKI JAKARTA",
+      "tahun": 2023,
+      "rls": 11.42
+    },
+    {
+      "provinsi_id": 3200,
+      "provinsi": "JAWA BARAT",
+      "tahun": 2023,
+      "rls": 9.16
+    },
+    {
+      "provinsi_id": 3300,
+      "provinsi": "JAWA TENGAH",
+      "tahun": 2023,
+      "rls": 8.44
+    },
+    {
+      "provinsi_id": 3400,
+      "provinsi": "DI YOGYAKARTA",
+      "tahun": 2023,
+      "rls": 10.16
+    },
+    {
+      "provinsi_id": 3500,
+      "provinsi": "JAWA TIMUR",
+      "tahun": 2023,
+      "rls": 8.53
+    },
+    {
+      "provinsi_id": 3600,
+      "provinsi": "BANTEN",
+      "tahun": 2023,
+      "rls": 9.48
+    },
+    {
+      "provinsi_id": 5100,
+      "provinsi": "BALI",
+      "tahun": 2023,
+      "rls": 9.74
+    },
+    {
+      "provinsi_id": 5200,
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tahun": 2023,
+      "rls": 8.39
+    },
+    {
+      "provinsi_id": 5300,
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tahun": 2023,
+      "rls": 8.31
+    },
+    {
+      "provinsi_id": 6100,
+      "provinsi": "KALIMANTAN BARAT",
+      "tahun": 2023,
+      "rls": 8.17
+    },
+    {
+      "provinsi_id": 6200,
+      "provinsi": "KALIMANTAN TENGAH",
+      "tahun": 2023,
+      "rls": 9.07
+    },
+    {
+      "provinsi_id": 6300,
+      "provinsi": "KALIMANTAN SELATAN",
+      "tahun": 2023,
+      "rls": 8.95
+    },
+    {
+      "provinsi_id": 6400,
+      "provinsi": "KALIMANTAN TIMUR",
+      "tahun": 2023,
+      "rls": 10.17
+    },
+    {
+      "provinsi_id": 6500,
+      "provinsi": "KALIMANTAN UTARA",
+      "tahun": 2023,
+      "rls": 9.53
+    },
+    {
+      "provinsi_id": 7100,
+      "provinsi": "SULAWESI UTARA",
+      "tahun": 2023,
+      "rls": 9.94
+    },
+    {
+      "provinsi_id": 7200,
+      "provinsi": "SULAWESI TENGAH",
+      "tahun": 2023,
+      "rls": 9.22
+    },
+    {
+      "provinsi_id": 7300,
+      "provinsi": "SULAWESI SELATAN",
+      "tahun": 2023,
+      "rls": 9.12
+    },
+    {
+      "provinsi_id": 7400,
+      "provinsi": "SULAWESI TENGGARA",
+      "tahun": 2023,
+      "rls": 9.62
+    },
+    {
+      "provinsi_id": 7500,
+      "provinsi": "GORONTALO",
+      "tahun": 2023,
+      "rls": 8.48
+    },
+    {
+      "provinsi_id": 7600,
+      "provinsi": "SULAWESI BARAT",
+      "tahun": 2023,
+      "rls": 8.48
+    },
+    {
+      "provinsi_id": 8100,
+      "provinsi": "MALUKU",
+      "tahun": 2023,
+      "rls": 10.38
+    },
+    {
+      "provinsi_id": 8200,
+      "provinsi": "MALUKU UTARA",
+      "tahun": 2023,
+      "rls": 9.61
+    },
+    {
+      "provinsi_id": 9100,
+      "provinsi": "PAPUA BARAT",
+      "tahun": 2023,
+      "rls": 10.14
+    },
+    {
+      "provinsi_id": 9200,
+      "provinsi": "PAPUA BARAT DAYA",
+      "tahun": 2023,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9400,
+      "provinsi": "PAPUA",
+      "tahun": 2023,
+      "rls": 7.34
+    },
+    {
+      "provinsi_id": 9500,
+      "provinsi": "PAPUA SELATAN",
+      "tahun": 2023,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9600,
+      "provinsi": "PAPUA TENGAH",
+      "tahun": 2023,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9700,
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tahun": 2023,
+      "rls": null
+    },
+    {
+      "provinsi_id": 9999,
+      "provinsi": "INDONESIA",
+      "tahun": 2023,
+      "rls": 9.13
+    },
+    {
+      "provinsi_id": 1100,
+      "provinsi": "ACEH",
+      "tahun": 2024,
+      "rls": 9.95
+    },
+    {
+      "provinsi_id": 1200,
+      "provinsi": "SUMATERA UTARA",
+      "tahun": 2024,
+      "rls": 10.18
+    },
+    {
+      "provinsi_id": 1300,
+      "provinsi": "SUMATERA BARAT",
+      "tahun": 2024,
+      "rls": 9.72
+    },
+    {
+      "provinsi_id": 1400,
+      "provinsi": "RIAU",
+      "tahun": 2024,
+      "rls": 9.69
+    },
+    {
+      "provinsi_id": 1500,
+      "provinsi": "JAMBI",
+      "tahun": 2024,
+      "rls": 9.26
+    },
+    {
+      "provinsi_id": 1600,
+      "provinsi": "SUMATERA SELATAN",
+      "tahun": 2024,
+      "rls": 8.98
+    },
+    {
+      "provinsi_id": 1700,
+      "provinsi": "BENGKULU",
+      "tahun": 2024,
+      "rls": 9.4
+    },
+    {
+      "provinsi_id": 1800,
+      "provinsi": "LAMPUNG",
+      "tahun": 2024,
+      "rls": 8.8
+    },
+    {
+      "provinsi_id": 1900,
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tahun": 2024,
+      "rls": 8.78
+    },
+    {
+      "provinsi_id": 2100,
+      "provinsi": "KEP. RIAU",
+      "tahun": 2024,
+      "rls": 10.65
+    },
+    {
+      "provinsi_id": 3100,
+      "provinsi": "DKI JAKARTA",
+      "tahun": 2024,
+      "rls": 11.49
+    },
+    {
+      "provinsi_id": 3200,
+      "provinsi": "JAWA BARAT",
+      "tahun": 2024,
+      "rls": 9.24
+    },
+    {
+      "provinsi_id": 3300,
+      "provinsi": "JAWA TENGAH",
+      "tahun": 2024,
+      "rls": 8.47
+    },
+    {
+      "provinsi_id": 3400,
+      "provinsi": "DI YOGYAKARTA",
+      "tahun": 2024,
+      "rls": 10.23
+    },
+    {
+      "provinsi_id": 3500,
+      "provinsi": "JAWA TIMUR",
+      "tahun": 2024,
+      "rls": 8.69
+    },
+    {
+      "provinsi_id": 3600,
+      "provinsi": "BANTEN",
+      "tahun": 2024,
+      "rls": 9.55
+    },
+    {
+      "provinsi_id": 5100,
+      "provinsi": "BALI",
+      "tahun": 2024,
+      "rls": 9.87
+    },
+    {
+      "provinsi_id": 5200,
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tahun": 2024,
+      "rls": 8.5
+    },
+    {
+      "provinsi_id": 5300,
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tahun": 2024,
+      "rls": 8.48
+    },
+    {
+      "provinsi_id": 6100,
+      "provinsi": "KALIMANTAN BARAT",
+      "tahun": 2024,
+      "rls": 8.28
+    },
+    {
+      "provinsi_id": 6200,
+      "provinsi": "KALIMANTAN TENGAH",
+      "tahun": 2024,
+      "rls": 9.17
+    },
+    {
+      "provinsi_id": 6300,
+      "provinsi": "KALIMANTAN SELATAN",
+      "tahun": 2024,
+      "rls": 9.02
+    },
+    {
+      "provinsi_id": 6400,
+      "provinsi": "KALIMANTAN TIMUR",
+      "tahun": 2024,
+      "rls": 10.22
+    },
+    {
+      "provinsi_id": 6500,
+      "provinsi": "KALIMANTAN UTARA",
+      "tahun": 2024,
+      "rls": 9.58
+    },
+    {
+      "provinsi_id": 7100,
+      "provinsi": "SULAWESI UTARA",
+      "tahun": 2024,
+      "rls": 10.02
+    },
+    {
+      "provinsi_id": 7200,
+      "provinsi": "SULAWESI TENGAH",
+      "tahun": 2024,
+      "rls": 9.28
+    },
+    {
+      "provinsi_id": 7300,
+      "provinsi": "SULAWESI SELATAN",
+      "tahun": 2024,
+      "rls": 9.22
+    },
+    {
+      "provinsi_id": 7400,
+      "provinsi": "SULAWESI TENGGARA",
+      "tahun": 2024,
+      "rls": 9.74
+    },
+    {
+      "provinsi_id": 7500,
+      "provinsi": "GORONTALO",
+      "tahun": 2024,
+      "rls": 8.64
+    },
+    {
+      "provinsi_id": 7600,
+      "provinsi": "SULAWESI BARAT",
+      "tahun": 2024,
+      "rls": 8.56
+    },
+    {
+      "provinsi_id": 8100,
+      "provinsi": "MALUKU",
+      "tahun": 2024,
+      "rls": 10.44
+    },
+    {
+      "provinsi_id": 8200,
+      "provinsi": "MALUKU UTARA",
+      "tahun": 2024,
+      "rls": 9.7
+    },
+    {
+      "provinsi_id": 9100,
+      "provinsi": "PAPUA BARAT",
+      "tahun": 2024,
+      "rls": 9.87
+    },
+    {
+      "provinsi_id": 9200,
+      "provinsi": "PAPUA BARAT DAYA",
+      "tahun": 2024,
+      "rls": 10.48
+    },
+    {
+      "provinsi_id": 9400,
+      "provinsi": "PAPUA",
+      "tahun": 2024,
+      "rls": 10.7
+    },
+    {
+      "provinsi_id": 9500,
+      "provinsi": "PAPUA SELATAN",
+      "tahun": 2024,
+      "rls": 8.99
+    },
+    {
+      "provinsi_id": 9600,
+      "provinsi": "PAPUA TENGAH",
+      "tahun": 2024,
+      "rls": 6.17
+    },
+    {
+      "provinsi_id": 9700,
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tahun": 2024,
+      "rls": 5.1
+    },
+    {
+      "provinsi_id": 9999,
+      "provinsi": "INDONESIA",
+      "tahun": 2024,
+      "rls": 9.22
+    },
+    {
+      "provinsi_id": 1100,
+      "provinsi": "ACEH",
+      "tahun": 2025,
+      "rls": 10.42
+    },
+    {
+      "provinsi_id": 1200,
+      "provinsi": "SUMATERA UTARA",
+      "tahun": 2025,
+      "rls": 10.29
+    },
+    {
+      "provinsi_id": 1300,
+      "provinsi": "SUMATERA BARAT",
+      "tahun": 2025,
+      "rls": 10.03
+    },
+    {
+      "provinsi_id": 1400,
+      "provinsi": "RIAU",
+      "tahun": 2025,
+      "rls": 9.8
+    },
+    {
+      "provinsi_id": 1500,
+      "provinsi": "JAMBI",
+      "tahun": 2025,
+      "rls": 9.32
+    },
+    {
+      "provinsi_id": 1600,
+      "provinsi": "SUMATERA SELATAN",
+      "tahun": 2025,
+      "rls": 9.28
+    },
+    {
+      "provinsi_id": 1700,
+      "provinsi": "BENGKULU",
+      "tahun": 2025,
+      "rls": 9.71
+    },
+    {
+      "provinsi_id": 1800,
+      "provinsi": "LAMPUNG",
+      "tahun": 2025,
+      "rls": 9.0
+    },
+    {
+      "provinsi_id": 1900,
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "tahun": 2025,
+      "rls": 9.09
+    },
+    {
+      "provinsi_id": 2100,
+      "provinsi": "KEP. RIAU",
+      "tahun": 2025,
+      "rls": 10.78
+    },
+    {
+      "provinsi_id": 3100,
+      "provinsi": "DKI JAKARTA",
+      "tahun": 2025,
+      "rls": 11.58
+    },
+    {
+      "provinsi_id": 3200,
+      "provinsi": "JAWA BARAT",
+      "tahun": 2025,
+      "rls": 9.46
+    },
+    {
+      "provinsi_id": 3300,
+      "provinsi": "JAWA TENGAH",
+      "tahun": 2025,
+      "rls": 8.62
+    },
+    {
+      "provinsi_id": 3400,
+      "provinsi": "DI YOGYAKARTA",
+      "tahun": 2025,
+      "rls": 10.58
+    },
+    {
+      "provinsi_id": 3500,
+      "provinsi": "JAWA TIMUR",
+      "tahun": 2025,
+      "rls": 8.81
+    },
+    {
+      "provinsi_id": 3600,
+      "provinsi": "BANTEN",
+      "tahun": 2025,
+      "rls": 9.82
+    },
+    {
+      "provinsi_id": 5100,
+      "provinsi": "BALI",
+      "tahun": 2025,
+      "rls": 10.07
+    },
+    {
+      "provinsi_id": 5200,
+      "provinsi": "NUSA TENGGARA BARAT",
+      "tahun": 2025,
+      "rls": 8.87
+    },
+    {
+      "provinsi_id": 5300,
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "tahun": 2025,
+      "rls": 8.88
+    },
+    {
+      "provinsi_id": 6100,
+      "provinsi": "KALIMANTAN BARAT",
+      "tahun": 2025,
+      "rls": 8.54
+    },
+    {
+      "provinsi_id": 6200,
+      "provinsi": "KALIMANTAN TENGAH",
+      "tahun": 2025,
+      "rls": 9.36
+    },
+    {
+      "provinsi_id": 6300,
+      "provinsi": "KALIMANTAN SELATAN",
+      "tahun": 2025,
+      "rls": 9.17
+    },
+    {
+      "provinsi_id": 6400,
+      "provinsi": "KALIMANTAN TIMUR",
+      "tahun": 2025,
+      "rls": 10.3
+    },
+    {
+      "provinsi_id": 6500,
+      "provinsi": "KALIMANTAN UTARA",
+      "tahun": 2025,
+      "rls": 9.69
+    },
+    {
+      "provinsi_id": 7100,
+      "provinsi": "SULAWESI UTARA",
+      "tahun": 2025,
+      "rls": 10.1
+    },
+    {
+      "provinsi_id": 7200,
+      "provinsi": "SULAWESI TENGAH",
+      "tahun": 2025,
+      "rls": 9.38
+    },
+    {
+      "provinsi_id": 7300,
+      "provinsi": "SULAWESI SELATAN",
+      "tahun": 2025,
+      "rls": 9.38
+    },
+    {
+      "provinsi_id": 7400,
+      "provinsi": "SULAWESI TENGGARA",
+      "tahun": 2025,
+      "rls": 9.9
+    },
+    {
+      "provinsi_id": 7500,
+      "provinsi": "GORONTALO",
+      "tahun": 2025,
+      "rls": 8.78
+    },
+    {
+      "provinsi_id": 7600,
+      "provinsi": "SULAWESI BARAT",
+      "tahun": 2025,
+      "rls": 8.91
+    },
+    {
+      "provinsi_id": 8100,
+      "provinsi": "MALUKU",
+      "tahun": 2025,
+      "rls": 10.63
+    },
+    {
+      "provinsi_id": 8200,
+      "provinsi": "MALUKU UTARA",
+      "tahun": 2025,
+      "rls": 9.78
+    },
+    {
+      "provinsi_id": 9100,
+      "provinsi": "PAPUA BARAT",
+      "tahun": 2025,
+      "rls": 9.9
+    },
+    {
+      "provinsi_id": 9200,
+      "provinsi": "PAPUA BARAT DAYA",
+      "tahun": 2025,
+      "rls": 10.6
+    },
+    {
+      "provinsi_id": 9400,
+      "provinsi": "PAPUA",
+      "tahun": 2025,
+      "rls": 10.65
+    },
+    {
+      "provinsi_id": 9500,
+      "provinsi": "PAPUA SELATAN",
+      "tahun": 2025,
+      "rls": 8.87
+    },
+    {
+      "provinsi_id": 9600,
+      "provinsi": "PAPUA TENGAH",
+      "tahun": 2025,
+      "rls": 6.27
+    },
+    {
+      "provinsi_id": 9700,
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "tahun": 2025,
+      "rls": 4.76
+    },
+    {
+      "provinsi_id": 9999,
+      "provinsi": "INDONESIA",
+      "tahun": 2025,
+      "rls": 9.41
+    }
+  ]
+}
